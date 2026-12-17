@@ -51,11 +51,11 @@ Die Lerneinheiten des Datentyps Tabelle sind für alle wissenschaftlichen Diszip
 
 Anders als andere im Datenkompetenzzentrum QUADRIGA entworfenen <a href="https://quadriga-dk.github.io/fallstudien/" class="external-link" target="_blank">Lerneinheiten</a> handelt es sich bei dieser OER um ein Szenario und nicht um eine Fallstudie, da dieser Lerneinheit keine spezifische Forschungsfrage zugrunde liegt. Thematischer Fokus ist hier, wie Forschungsdaten aus früheren Projekten nachträglich und entsprechend den <a href="https://www.gofair.foundation/fair-principles" class="external-link" target="_blank">FAIR-Prinzipien</a> publiziert werden können. Dabei ist das Szenario wie ein Walkthrough aufgebaut, das die Nutzer:innen Schritt für Schritt (vgl. Abb. 2) durch die Vorbereitungen zur Veröffentlichung führt, Fallstricke identifiziert und Lösungen anbietet.
 
-Die folgende Abbildung zeigt die 3 Schritte dieses Szenarios, die den Hauptkapiteln entsprechen.
+Die folgende Abbildung zeigt die 3 Schritte dieses Szenarios, die den Hauptkapiteln entsprechen.  
 
 ```{figure} /assets/steps_cs4.png
 ---
-align: left
+align: center
 width: 75%
 ---
 Visualisierung der 3 Schritte dieses Lehrbuchs.

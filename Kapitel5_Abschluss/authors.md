@@ -108,7 +108,7 @@
 </tr>
 </table>
 
-### Juliane Schmeling <a href="https://orcid.org/0009-0005-9814-1139" target="_blank">![](_images/ORCID-iD_icon-16x16.png)</a>
+### Juliane Schmeling <a href="https://orcid.org/0009-0005-9814-1139" target="_blank">![](/assets/ORCID-iD_icon_24x24.png)</a>
 
 <table style="margin-left: 0">
 <tr>
@@ -125,7 +125,7 @@
 </tr>
 </table>
 
-### Vivien Petras <a href="https://orcid.org/0000-0002-8113-1509" target="_blank">![](/assets/ORCID-iD_icon-16x16.png)</a>
+### Vivien Petras <a href="https://orcid.org/0000-0002-8113-1509" target="_blank">![](/assets/ORCID-iD_icon_24x24.png)</a>
 
 <table style="margin-left: 0">
 <tr>
